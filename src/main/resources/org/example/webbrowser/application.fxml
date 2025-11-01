@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.web.WebView?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="599.0" prefWidth="757.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.webbrowser.Controller">
+   <children>
+      <WebView fx:id="webView" layoutX="3.0" layoutY="47.0" prefHeight="550.0" prefWidth="751.0" AnchorPane.bottomAnchor="2.0" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="47.0" />
+      <Button fx:id="loadBtn" layoutX="653.0" layoutY="14.0" mnemonicParsing="false" onAction="#loadPage" prefHeight="24.0" prefWidth="40.0" AnchorPane.rightAnchor="64.0" AnchorPane.topAnchor="14.0" />
+      <TextField fx:id="textField" layoutX="146.0" layoutY="14.0" onAction="#loadPage" prefHeight="24.0" prefWidth="499.0" AnchorPane.leftAnchor="146.0" AnchorPane.rightAnchor="112.0" AnchorPane.topAnchor="14.0" />
+      <Button fx:id="homeBtn" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#homePage" prefHeight="24.0" prefWidth="32.0" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0" />
+      <Button fx:id="reloadBtn" layoutX="78.0" layoutY="14.0" mnemonicParsing="false" onAction="#reloadPage" prefHeight="24.0" prefWidth="32.0" />
+      <Button fx:id="backBtn" layoutX="46.0" layoutY="14.0" mnemonicParsing="false" onAction="#back" prefHeight="24.0" prefWidth="32.0" />
+      <Button fx:id="forwardBtn" layoutX="110.0" layoutY="14.0" mnemonicParsing="false" onAction="#forward" prefHeight="24.0" prefWidth="32.0" />
+      <Button fx:id="devModeBtn" layoutX="703.0" layoutY="14.0" mnemonicParsing="false" onAction="#devMode" prefHeight="24.0" prefWidth="40.0" AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="14.0" />
+   </children>
+</AnchorPane>
